@@ -6,10 +6,10 @@ class ChatScreen extends StatefulWidget {
   ChatScreen({required this.contactName});
 
   @override
-  _ChatScreenState createState() => _ChatScreenState();
+  ChatScreenState createState() => ChatScreenState();
 }
 
-class _ChatScreenState extends State<ChatScreen> {
+class ChatScreenState extends State<ChatScreen> {
   static final Map<String, List<Map<String, dynamic>>> chatMessages = {};
   late List<Map<String, dynamic>> messages;
   final TextEditingController controller = TextEditingController();
